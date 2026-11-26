@@ -8,6 +8,8 @@ bulletin and then broken by the absurd weather itself.
 
 import os
 
+MAX_CHARS = 120
+
 ENTRY = (
     "In Quillhaven, expect showers of fountain pens at 14:00, "
     "clearing by dusk; residents should sign nothing outdoors."
@@ -16,7 +18,9 @@ ENTRY = (
 
 def main() -> None:
     line = ENTRY
-    assert 1 <= len(line) <= 120, f"entry must be 1-120 chars, got {len(line)}"
+    assert 1 <= len(line) <= MAX_CHARS, (
+        f"entry must be 1-{MAX_CHARS} chars, got {len(line)}"
+    )
     assert "\n" not in line and "\r" not in line, "entry must be a single line"
     assert line.strip(), "entry must not be only whitespace"
 
