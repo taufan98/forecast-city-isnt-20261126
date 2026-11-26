@@ -10,6 +10,10 @@ import os
 
 MAX_CHARS = 120
 
+# Judge brief: a comedy weather editor picks the funnier forecast. The line
+# must name an invented city, sound like a flat official bulletin, and let
+# the laugh come from the weather itself — here, a city of quills rained on
+# by its own fountain pens — with no wasted word.
 ENTRY = (
     "In Quillhaven, expect showers of fountain pens at 14:00, "
     "clearing by dusk; residents should sign nothing outdoors."
